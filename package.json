@@ -12,7 +12,7 @@
     "@tippyjs/react": "^4.2.6",
     "@typeform/embed": "^5.1.0",
     "framer-motion": "^11.11.10",
-    "next": "15.0.2",
+    "next": "15.5.31",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-tooltip": "^5.28.0"
@@ -20,5 +20,8 @@
   "devDependencies": {
     "postcss": "^8",
     "tailwindcss": "^3.4.1"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }
